@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <style>
+      h1 {
+        width: max-content;
+        transition: all 0.4s;
+      }
+    </style>
+  </head>
+  <body>
+    <h1 class="heading">AROOJ FAISAL</h1>
+    <button id="btun">ho ja</button>
+
+    <script>
+      // let btn = document.getElementById("btun");
+      // let text = document.getElementsByClassName(.heading);
+      // console.log(text);
+
+      let btn = document.querySelector("#btun");
+      let heading = document.querySelector(".heading");
+
+      btn.addEventListener("click", () => {
+        if (heading.innerHTML == "AROOJ FAISAL") {
+          heading.innerHTML = "FUTURE CSS OFFICER";
+          btn.innerHTML = "ho gaya hai";
+          heading.style.color = "green";
+          heading.style.transform = "rotate(360deg)";
+        } else {
+          heading.innerHTML = "AROOJ FAISAL";
+          btn.innerHTML = "ho ja";
+          heading.style.color = "grey";
+          heading.style.transform = "rotate(0)";
+        }
+      });
+    </script>
+  </body>
+</html>
